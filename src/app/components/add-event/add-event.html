@@ -1,0 +1,19 @@
+<div class="container">
+  <h2>Add New Event</h2>
+  <div class="form-group">
+    <label>Event Title:</label>
+    <input type="text" [(ngModel)]="newEvent.eventTitle" />
+  </div>
+  <div class="form-group">
+    <label>Location:</label>
+    <input type="text" [(ngModel)]="newEvent.location" />
+  </div>
+  <div class="form-group">
+    <label>Ticket Price:</label>
+    <input type="text" [(ngModel)]="newEvent.ticketPrice" />
+  </div>
+  <div class="form-buttons">
+    <button class="btn-submit" (click)="submitEvent()" [disabled]="!isFormValid()">Submit</button>
+    <button class="btn-cancel" (click)="cancel()">Cancel</button>
+  </div>
+</div>

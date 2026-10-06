@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>CampusBuzz - Event Listing</h2>
+  <div class="card" *ngFor="let event of events">
+    <div class="card-info">
+      <strong>{{ event.eventTitle }}</strong>
+      <p>Location: {{ event.location }}</p>
+      <p>Price: {{ event.ticketPrice }}</p>
+    </div>
+    <div class="card-buttons">
+      <button class="btn-edit" (click)="editEvent(event.eventId)">Edit</button>
+      <button class="btn-delete" (click)="deleteEvent(event.eventId)">Delete</button>
+    </div>
+  </div>
+</div>
